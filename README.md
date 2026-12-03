@@ -4,26 +4,26 @@ Calculate geometric variance.
 
 ## Example
 
-``` javascript
-var geovar = require('geometric-variance');
+```javascript
+import { geometricVariance } from 'geometric-variance';
 
-geovar(0.5);
+geometricVariance(0.5);
 // => 2
 ```
 
 ## Installation
 
-``` bash
+```bash
 $ npm install geometric-variance
 ```
 
 ## API
 
-``` javascript
-var geovar = require('geometric-variance');
+```javascript
+import { geometricVariance } from 'geometric-variance';
 ```
 
-### `geovar(p)`
+### `geometricVariance(p: number)`
 
 Returns _Number_ geometric distribution variance of _Number_ success probability
 `p`.
